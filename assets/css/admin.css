@@ -1,0 +1,90 @@
+/* Admin Dashboard Styles */
+.admin-dashboard {
+    background-color: #f8f9fa;
+}
+
+/* Navbar customization */
+.navbar-admin {
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+
+/* Card styling */
+.card {
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,.075);
+    margin-bottom: 1.5rem;
+}
+
+.card-header {
+    border-bottom: 1px solid rgba(0,0,0,.05);
+    background-color: #fff;
+    padding: 1rem 1.5rem;
+}
+
+/* Sidebar navigation */
+.nav-pills .nav-link.active {
+    background-color: rgba(255,255,255,.1);
+    color: white;
+}
+
+/* Table styling */
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    border-bottom-width: 1px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+    color: #6c757d;
+}
+
+/* Badge customization */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+    font-size: 0.75em;
+}
+
+/* Icon circle for stats */
+.icon-circle {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255,255,255,.2);
+}
+
+/* Stats card customization */
+.card.bg-primary .icon-circle,
+.card.bg-success .icon-circle,
+.card.bg-info .icon-circle,
+.card.bg-warning .icon-circle {
+    background-color: rgba(0,0,0,.15);
+}
+
+/* Tab content spacing */
+.tab-content {
+    padding: 0;
+}
+
+/* Modal header customization */
+.modal-header.bg-primary {
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .col-lg-2 {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+    .col-lg-10 {
+        width: 100%;
+    }
+}

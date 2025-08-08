@@ -1,0 +1,59 @@
+/* Artisan Dashboard Styles */
+.artisan-dashboard {
+    background-color: #f8f9fa;
+}
+
+/* Navbar customization */
+.navbar-artisan {
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+
+/* Profile card */
+.profile-card {
+    text-align: center;
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,.075);
+}
+
+.profile-card img {
+    border: 3px solid rgba(0,0,0,.1);
+}
+
+/* Portfolio items */
+.portfolio-item {
+    transition: transform 0.2s;
+    border: none;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,.075);
+}
+
+.portfolio-item:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio-item .card-img-top {
+    object-fit: cover;
+}
+
+/* Messages list */
+.message-item.unread {
+    background-color: rgba(13,110,253,.1);
+}
+
+/* Rating stars */
+.rating-stars {
+    color: #ffc107;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .col-lg-3 {
+        width: 100%;
+        margin-bottom: 1.5rem;
+    }
+    .col-lg-9 {
+        width: 100%;
+    }
+}
